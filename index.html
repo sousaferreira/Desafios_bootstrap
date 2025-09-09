@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <title>Bootstrap</title>
+</head>
+<style type="text/css">
+    .star{
+        height: 20px;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+
+</style>
+
+<body>
+    <div class="container">
+        <nav class="navbar  navbar-expand-sm">
+            <a href="" class="navbar-brand">
+                <img src="assets/images/logo.svg" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between" id="menuNavbar">
+                <div class="navbar-nav mx-auto">
+                    <a href="#init" class="nav-link">Ínicio</a>
+                    <a href="#sobre" class="nav-link">Sobre nós</a>
+                    <a href="#pop" class="nav-link">Populares</a>
+                </div>
+                <a href="" class="btn btn-danger rounded-pill px-2">Baixar App</a>
+
+            </div>
+        </nav>
+
+        <div class="row align-items-center justify-content-between" id="init">
+            <div class="col-md-6">
+                <h3 class="fw-bold">Comida Oriental</h3>
+                <p class="text-muted"> A culinária Japonesa é bastante equilibrada, sendo muito rica em peixes (ômega
+                    3),
+                    vegetais, massas e ingredientes frescos.</p>
+                <a href="" class="btn btn-danger rounded-pill px-4">Ver cardapio</a>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <img src="assets/images/image1.jpeg" alt="" class="img-fluid" style="max-width: 200px;">
+            </div>
+        </div>
+
+
+        <div class="row align-items-center m-4 justify-content-between" id="sobre">
+            <div class="col-12 col-sm-4 col-md-4 mb-5 mb-sm-0">
+                <img src="assets/images/image.jpeg" alt="" class="img-fluid imagem" style="border-radius: 50px;">
+            </div>
+            <div class="col-12 col-sm-8 col-md-8">
+                <p>Sobre nós</p>
+                <h2 class="fw-bold">Feita de forma Tradicional</h2>
+                <p>Cada prato "feita de forma tradicional" é uma ode à excelência. Desde o meticuloso corte do sashimi
+                    até a preparação delicada do sushi, cada etapa é uma reverência à herança culinária do Japão.</p>
+            </div>
+        </div>
+
+
+        <div class="row d-flex justify-content-center mt-5 mb-5" id="pop">
+            <h3 class="fw-bold text-center mb-4">Populares</h3>
+
+            <div class="card border-0" style="width: 15rem;">
+                <img src="assets/images/Cuscuz1.png" class="card-img-top " alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Ramen de frango</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+            <div class="card border-0" style="width: 15rem; ">
+                <img src="assets/images/Cuscuz2.png" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Ramen de frango</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+            <div class="card border-0" style="width: 15rem;">
+                <img src="assets/images/Cuscuz1.png" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Ramen de frango</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center mx-auto mt-3 mb-5">
+            <h3 class="fw-bold text-center mb-4">Comentários</h3>
+            <div class="col-md-5">
+                <div class="card h-100 border-0" style="background-color: #F8F5F2;">
+                    <img src="assets/images/profile-1.png" alt="" class="card-img-top m-2" style="max-width: 90px;">
+                    <div class="card-body">
+                        <h3 class="card-title">Raimunda Sousa</h3>
+                        <p class="card-text">Ótimo serviço! Encantada
+                            com a qualidade dos pratos.</p>
+
+                        <div class="star.container">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="card h-100 border-0" style="background-color: #F8F5F2;">
+                    <img src="assets/images/profile-2.png" alt="" class="card-img-top m-2" style="max-width: 90px;">
+                    <div class="card-body">
+                        <h3 class="card-title">Antônio Martins</h3>
+                        <p class="card-text">Não é apenas a comida excelente,
+                            o serviço torna a experiência especial.</p>
+                    
+                           <div class="star.container">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                            <img class="star" src="assets/images/star.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-2">
+                    <ul class="list-group" >
+                        <li class="list-group-item"  style="border: none; color: re;">Produto</li>
+                        <li class="list-group-item"  style="border: none;">Todos</li>
+                        <li class="list-group-item"  style="border: none;">Sushi</li>
+                        <li class="list-group-item"  style="border: none;">Premium</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-2">
+                    <ul class="list-group" >
+                        <li class="list-group-item"  style="border: none; color: re;">Produto</li>
+                        <li class="list-group-item"  style="border: none;">Todos</li>
+                        <li class="list-group-item"  style="border: none;">Sushi</li>
+                        <li class="list-group-item"  style="border: none;">Premium</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-2">
+                    <ul class="list-group" >
+                        <li class="list-group-item"  style="border: none; color: re;">Produto</li>
+                        <li class="list-group-item"  style="border: none;">Todos</li>
+                        <li class="list-group-item"  style="border: none;">Sushi</li>
+                        <li class="list-group-item"  style="border: none;">Premium</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-2">
+                    <ul class="list-group" >
+                        <li class="list-group-item"  style="border: none; color: re;">Produto</li>
+                        <li class="list-group-item"  style="border: none;">Todos</li>
+                        <li class="list-group-item"  style="border: none;">Sushi</li>
+                        <li class="list-group-item"  style="border: none;">Premium</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="row m-3 justify-content-center m-4">
+                <div class="col-md-5">
+                    <img src="assets/images/logo.svg" alt="">
+                </div>
+                <div class="col-md-4">
+                    <img src="assets/images/facebook.svg" alt="">
+                    <img src="assets/images/instagram.svg" alt="">
+                    <img src="assets/images/twitter.svg" alt="">
+                </div>
+            </div>
+    </div>
+    <script type="text/javascript" src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
